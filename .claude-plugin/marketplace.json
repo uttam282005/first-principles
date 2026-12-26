@@ -1,0 +1,16 @@
+{
+  "name": "first-principles",
+  "owner": {
+    "name": "uttam282005"
+  },
+  "metadata": {
+    "description": "First Principles Thinking skill based on Farnam Street's guide (fs.blog/first-principles/)."
+  },
+  "plugins": [
+    {
+      "name": "first-principles",
+      "source": "./",
+      "description": "First Principles Thinking skill based on Farnam Street (fs.blog/first-principles/)."
+    }
+  ]
+}
